@@ -1,0 +1,15 @@
+lipamount/
+├── include/
+│   ├── amount.h
+│   ├── currency.h
+├── src/
+│   ├── amount.cpp
+│   ├── currency.cpp
+├── tests/
+│   ├── unit/
+│   │   ├── test_amount.cpp
+│   │   └── test_currency.cpp
+│   └── integration/
+│       └── main.cpp
+├── CMakeLists.txt
+└── README.md

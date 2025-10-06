@@ -1,0 +1,5 @@
+C:/Work/CPP_APPS/lipamount/build/CMakeFiles/lipamount.dir
+C:/Work/CPP_APPS/lipamount/build/CMakeFiles/test_amount_unit.dir
+C:/Work/CPP_APPS/lipamount/build/CMakeFiles/test.dir
+C:/Work/CPP_APPS/lipamount/build/CMakeFiles/edit_cache.dir
+C:/Work/CPP_APPS/lipamount/build/CMakeFiles/rebuild_cache.dir
